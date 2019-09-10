@@ -21,9 +21,7 @@ This can be done using AppRegistry.registerComponent
 
 `import { appName } from './app.json';  `
 
-  
-
-`AppRegistry.registerComponent(appName, () => App);  
+`AppRegistry.registerComponent(appName, () => App); ` 
 
 ***
 `
