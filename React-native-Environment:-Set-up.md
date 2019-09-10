@@ -24,8 +24,6 @@ This can be done using AppRegistry.registerComponent
 `AppRegistry.registerComponent(appName, () => App); ` 
 
 ***
-`
-
 Instructions to set up:
 https://facebook.github.io/react-native/docs/getting-started.html
 ***
